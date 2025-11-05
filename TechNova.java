@@ -52,7 +52,11 @@ public class TechNova {
 	
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-		TechNova e1 =new TechNova(420,"praneeth",50000,2);
-		e1.display();
+		System.out.println("enetr size");
+		int n=sc.nextInt();
+		for(int i=1;i<=n;i++) {
+		TechNova i1 =new TechNova(sc.nextInt(),sc.next(),sc.nextInt(),sc.nextInt());
+		i1.display();
+		}
 	}
 }
